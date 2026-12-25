@@ -1,4 +1,10 @@
-# github-final-project
-# Este proyecto esta basado en el calculo de intereses para usuarios de bajos ingresos 
-# Al utilizar esta aplicacion se incentivara y dara oportunidades a esta personas 
-# Gracias a los mirocreditos de la empresa podran acceder a muchos beneficios
+# This is the README.md file for the **github-final-project**
+
+A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
+
+Input:
+   p, principal amount
+   t, time period in years
+   r, annual rate of interest
+Output
+   simple interest = p*t*r/100
